@@ -16,6 +16,12 @@ tools only — no paid APIs, no paid subscriptions.
   - `yu-ye-bian-li-dian/` — 《雨夜便利店》 manhua short: storyboard + v3 production log.
   - `short-film-prompt-playbook.md` — Short-film / voice prompt playbook
     (shot-brief syntax, camera moves, CosyVoice 3 / Kokoro / Edge-TTS notes).
+- `tools/` — Small utilities for the team.
+  - `bugbot.py` — Bug-scan + safe auto-fix bot (Claude wrote it 2026-12-05):
+    syntax checks, runs existing tests, static scans for common bug patterns
+    (None deref, out-of-bounds, div-by-zero, hardcoded secrets, TODOs,
+    duplicate code), safe auto-fixes with `.bugbot.bak` backups, Markdown/JSON
+    reports. Usage: `python3 bugbot.py <project-dir> -o report.md --fix`.
 
 ## Status (as of 2026-12-05)
 
